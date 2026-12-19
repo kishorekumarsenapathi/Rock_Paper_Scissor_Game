@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies (if you ever add npm packages)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files (never upload secrets)
+.env
+.env.local
+
+# Archives and temporary files
+*.zip
+*.rar
+*.7z
+*.tmp
+*.bak
